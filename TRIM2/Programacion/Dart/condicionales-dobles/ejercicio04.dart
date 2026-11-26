@@ -1,0 +1,30 @@
+import 'dart:io';
+
+void main(List<String> args) {
+  /* 
+Una empresa de bienes raíces ofrece casas de interés social, bajo las siguientes condiciones: Si los ingresos del
+comprador son mayores o iguales a $800000 la cuota inicial será del 15% del costo de la casa y el resto se
+distribuirá en pagos mensuales, a pagar en diez años. Si los ingresos del comprador son inferiores a de $800000
+la cuota inicial será del 30% del costo de la casa y el resto se distribuirá en pagos mensuales a pagar en 7 años.
+La empresa quiere saber cuanto debe pagar un comprador por concepto de cuota inicial y cuanto por cada
+pago mensual ingresando el valor de la casa.
+  */
+
+//1-Definición 
+
+double valorCasa, cuotaInicial, pagosMensuales, ingresos;
+String teclado; 
+
+//2-Entrada
+print("Ingrese cuánto dinero gana?");
+teclado = stdin.readLineSync() ?? "";
+ingresos = double.parse(teclado);
+
+print("Cuánto cuesta la casa?");
+teclado = stdin.readLineSync() ?? "";
+valorCasa = double.parse(teclado);
+
+if (ingresos >= 800000) {
+  
+}
+}
